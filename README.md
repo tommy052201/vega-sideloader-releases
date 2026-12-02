@@ -37,9 +37,10 @@ You do not configure WSL or the SDK yourself. Everything lives in `%LOCALAPPDATA
 ## Requirements
 
 - Windows 10 (2004+) or Windows 11, 64-bit, with virtualization enabled.
-- About 10 GB of free disk space for the environment.
+- About 12 GB of free disk space for the environment (the Vega SDK alone is about 7 GB). The Vega SDK collects telemetry by default, as described by Amazon.
 - Amazon documents the Vega SDK for native Ubuntu and macOS; running it in WSL is not officially supported by Amazon.
 
 ## Integrity
 
 Each release includes `VegaSideloader.exe.sha256`.
+
